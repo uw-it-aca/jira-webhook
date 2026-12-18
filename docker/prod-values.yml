@@ -7,6 +7,9 @@ gateway:
     tokensPerFill: 10
     fillInterval: 1s
 
+proxyServer:
+  enabled: true
+
 autoscaling:
   enabled: true
   minReplicas: 2
